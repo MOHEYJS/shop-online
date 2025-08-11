@@ -1,0 +1,51 @@
+{
+  "addToCart": "Add to Cart",
+  "products": [
+    {
+      "watch_address": "Smart Watch",
+      "watch_title": "(Refurbished) GTS 2 Smart Watch with Ultra HD AMOLED Display, Built-in Amazon Alexa, GPS, SpO2 & Stress Monitor"
+    },
+    {
+      "watch_address": "office chair",
+      "watch_title": "  Height-Adjustable Velvet Office Study Desk Chair for Salon, Spa, Bar in Dark Grey Color"
+    },
+    {
+      "watch_address": "chair",
+      "watch_title": "  Velvet Office Study Desk Chair for Salon, Spa, Bar in Dark Grey Color"
+    },
+    {
+      "watch_address": "iphone case",
+      "watch_title": "  Compatible with Iphone and Android Premium Line AGOLD FN - BT10 Magnetic Case (WHITE)"
+    },
+    {
+      "watch_address": "headphones",
+      "watch_title": "WH-1000XM5 Wireless Noise Cancelling Headphones (30h Battery, Touch Sensor, Quick Charge Function, Optimised for Amazon Alexa, Headset with Microphone) Midnight Blue, Blue"
+    },
+    {
+      "watch_address": "lounge chair",
+      "watch_title": "  Height-Adjustable Faux Leather Office Study Desk Chair for Salon, Bar in Grey & White Color"
+    }
+  ],
+  "navbar": [
+    {
+      "hello": "hello",
+      "signIn": "signIn",
+      "signUp": "signUp"
+    },
+    {
+      "Orders": "Orders"
+    },
+    {
+      "Cart": "shopping cart",
+      "Remove_from_basket": "Remove from basket",
+      "checkout": "checkout"
+    }
+  ],
+  "skills": [
+    {
+      "experience": "Skills and experience that shape eCommerce",
+      "title": "Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat",
+      "value": "in their first year withus!"
+    }
+  ]
+}

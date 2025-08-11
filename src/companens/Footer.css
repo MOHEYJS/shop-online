@@ -1,0 +1,22 @@
+.amazon-footer {
+    background-color: #232f3e;
+    color: #fff;
+    font-size: 14px;
+}
+
+.amazon-footer .back-to-top {
+    background-color: #37475a;
+}
+
+.amazon-footer .footer-links a {
+    color: #ddd;
+    text-decoration: none;
+}
+
+.amazon-footer .footer-links a:hover {
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    background-color: #131a22;
+}
